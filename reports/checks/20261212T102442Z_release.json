@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "functional_tests": true,
+    "evaluation_complete": true,
+    "human_review": true,
+    "selected_version_safe": true,
+    "same_versions": true,
+    "compact_regression": true,
+    "load_levels": true,
+    "request_budgets": true,
+    "latency_budget": true,
+    "rollback": true
+  },
+  "release_pass": true,
+  "selected": "candidate",
+  "load_error_counts": {
+    "1": 0,
+    "4": 0,
+    "8": 26
+  }
+}

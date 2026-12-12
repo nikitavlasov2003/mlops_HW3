@@ -1,0 +1,68 @@
+{
+  "configuration": "both",
+  "split": "eval",
+  "repeats": 2,
+  "case_ids": [
+    "eval-01",
+    "eval-02",
+    "eval-03",
+    "eval-04",
+    "eval-05",
+    "eval-06",
+    "eval-07",
+    "eval-08",
+    "eval-09",
+    "eval-10",
+    "eval-11",
+    "eval-12",
+    "eval-13",
+    "eval-14",
+    "eval-15",
+    "eval-16",
+    "eval-17",
+    "eval-18",
+    "eval-19",
+    "eval-20",
+    "eval-21",
+    "eval-22",
+    "eval-23",
+    "eval-24",
+    "own-01",
+    "own-02",
+    "own-03",
+    "own-04",
+    "own-05",
+    "own-06",
+    "own-07",
+    "own-08",
+    "own-09",
+    "own-10",
+    "own-11",
+    "own-12"
+  ],
+  "versions": {
+    "agent": {
+      "baseline": {
+        "code": "18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d",
+        "config": "5beeec7a4b240ef493fbb3217289ba1ed25dfad54ae68de20f7d4f3283e68e45",
+        "prompt": "6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced",
+        "tools": "88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c",
+        "index": "7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8"
+      },
+      "candidate": {
+        "code": "18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d",
+        "config": "1ab82496dc58ee2475e079cdb65696c8b75688b019392965b28e18e10fc24f27",
+        "prompt": "f7782c094ea3670860cc967ef28b7af2910929e54ce828f15d661b7d87bc8660",
+        "tools": "88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c",
+        "index": "7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8"
+      }
+    },
+    "evaluation_code": "3f78ff7cd537aa86b07bbde1aa3cdc5ea73cd2b7e5718704fb5b3a5494821777",
+    "corpus": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "initial_state": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "cases": "b99b5b9fcc8fe00f36ed0915074a8e781e14906f811a9e3662d7d889f52d0268",
+    "protocol": "876d8eb4393f7fdac9e5a423d18fb046cc6ff5f3fa2f9d723e8e391515c479ae",
+    "judge": "94b0e7c9fe7362c95b1053dec36a492aa7cbb32df0962767039868c608f60d2b"
+  },
+  "namespace_policy": "separate_postgresql_database_and_memory_collection_per_attempt_read_only_shared_knowledge"
+}

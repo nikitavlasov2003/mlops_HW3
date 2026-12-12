@@ -1,0 +1,83 @@
+{
+  "info": {
+    "trace_id": "tr-25c13e758680ca829ee85befd62ddaae",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-11T22:57:04.996Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.user": "root",
+      "mlflow.source.name": "/app/tools/eval_worker.py",
+      "mlflow.traceOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение Tbf71945e403b46d4a828c680d51fa198 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], ...",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 7219, \"num_spans\": 2, \"max\": 2540, \"p25\": 1532, \"p50\": 1868, \"p75\": 2204}",
+      "mlflow.trace.sizeBytes": "7219",
+      "mlflow.source.git.commit": "",
+      "mlflow.source.git.repoURL": "",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.traceInputs": "{\"request_id\": \"6d88d96e-9ace-4f46-936f-883cc96531f4\", \"dialog_id\": \"35054859-b49f-4965-8744-2bb9fab71b78\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 90cbce61-962d-40e7-b42c-4ffd7974fe93\", \"ve...",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.source.git.branch": ""
+    },
+    "tags": {
+      "mlflow.artifactLocation": "mlflow-artifacts:/1/traces/tr-25c13e758680ca829ee85befd62ddaae/artifacts",
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.traceName": "support_request"
+    },
+    "request_preview": "{\"request_id\": \"6d88d96e-9ace-4f46-936f-883cc96531f4\", \"dialog_id\": \"35054859-b49f-4965-8744-2bb9fab71b78\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 90cbce61-962d-40e7-b42c-4ffd7974fe93\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"5f16e3047815b4eaa827f74b3b39854d28522f0401a36127abaf82b2eeee860a\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+    "response_preview": "{\"state\": \"completed\", \"answer\": \"Обращение Tbf71945e403b46d4a828c680d51fa198 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4118457959993975, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"90cbce61-962d-40e7-b42c-4ffd7974fe93\"}, \"result\": {\"ticket_id\": \"Tbf71945e403b46d4a828c680d51fa198\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Медленная работа поиска\", \"description\": \"Поиск долго открывает результаты по названию файла.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.3641308170008415}]}}",
+    "execution_duration_ms": 382
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "JcE+dYaAyoKe6Fvv1i3arg==",
+        "span_id": "m0CWItXePl8=",
+        "parent_span_id": null,
+        "name": "support_request",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797029824996066479,
+        "end_time_unix_nano": 1797029825378280614,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-25c13e758680ca829ee85befd62ddaae\"",
+          "mlflow.spanType": "\"AGENT\"",
+          "mlflow.spanInputs": "{\"request_id\": \"6d88d96e-9ace-4f46-936f-883cc96531f4\", \"dialog_id\": \"35054859-b49f-4965-8744-2bb9fab71b78\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 90cbce61-962d-40e7-b42c-4ffd7974fe93\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"5f16e3047815b4eaa827f74b3b39854d28522f0401a36127abaf82b2eeee860a\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+          "mlflow.spanOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение Tbf71945e403b46d4a828c680d51fa198 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4118457959993975, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"90cbce61-962d-40e7-b42c-4ffd7974fe93\"}, \"result\": {\"ticket_id\": \"Tbf71945e403b46d4a828c680d51fa198\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Медленная работа поиска\", \"description\": \"Поиск долго открывает результаты по названию файла.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.3641308170008415}]}}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      },
+      {
+        "trace_id": "JcE+dYaAyoKe6Fvv1i3arg==",
+        "span_id": "/Boia8Gr55Q=",
+        "parent_span_id": "m0CWItXePl8=",
+        "name": "create_ticket",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797029825012821247,
+        "end_time_unix_nano": 1797029825374595284,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-25c13e758680ca829ee85befd62ddaae\"",
+          "mlflow.spanType": "\"TOOL\"",
+          "mlflow.spanInputs": "{\"proposal_id\": \"90cbce61-962d-40e7-b42c-4ffd7974fe93\"}",
+          "mlflow.spanOutputs": "{\"ticket_id\": \"Tbf71945e403b46d4a828c680d51fa198\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Медленная работа поиска\", \"description\": \"Поиск долго открывает результаты по названию файла.\", \"priority\": \"P2\", \"status\": \"open\"}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}

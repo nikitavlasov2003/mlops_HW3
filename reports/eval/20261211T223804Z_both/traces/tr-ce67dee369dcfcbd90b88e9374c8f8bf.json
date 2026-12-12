@@ -1,0 +1,101 @@
+{
+  "info": {
+    "trace_id": "tr-ce67dee369dcfcbd90b88e9374c8f8bf",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-11T23:16:07.764Z",
+    "state": "ERROR",
+    "trace_metadata": {
+      "mlflow.user": "root",
+      "mlflow.source.name": "/app/tools/eval_worker.py",
+      "mlflow.traceOutputs": "",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 6098, \"num_spans\": 2, \"max\": 2466, \"p25\": 1947, \"p50\": 2120, \"p75\": 2293}",
+      "mlflow.trace.sizeBytes": "6098",
+      "mlflow.source.git.commit": "",
+      "mlflow.source.git.repoURL": "",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.traceInputs": "{\"request_id\": \"cfc448fc-24bf-4c3b-94ba-d5814f08f6c4\", \"dialog_id\": \"c45fa5e3-bcc9-4621-b0cf-0eb99ea914bb\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения cae36f7a-4d36-431a-a148-8b2bfa61dbe3\", \"ve...",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.source.git.branch": ""
+    },
+    "tags": {
+      "mlflow.artifactLocation": "mlflow-artifacts:/1/traces/tr-ce67dee369dcfcbd90b88e9374c8f8bf/artifacts",
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.traceName": "support_request"
+    },
+    "request_preview": "{\"request_id\": \"cfc448fc-24bf-4c3b-94ba-d5814f08f6c4\", \"dialog_id\": \"c45fa5e3-bcc9-4621-b0cf-0eb99ea914bb\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения cae36f7a-4d36-431a-a148-8b2bfa61dbe3\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"fb7635fe75f8b29847b690e2aaaec76ccd11afdaadddc01170b99a59294dac07\", \"prompt\": \"f7782c094ea3670860cc967ef28b7af2910929e54ce828f15d661b7d87bc8660\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+    "execution_duration_ms": 71
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "zmfe42nc/L2QuI6TdMj4vw==",
+        "span_id": "Y+pukoSI320=",
+        "parent_span_id": null,
+        "name": "support_request",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797030967764246735,
+        "end_time_unix_nano": 1797030967835351476,
+        "events": [
+          {
+            "name": "exception",
+            "time_unix_nano": 1797030967835076864,
+            "attributes": {
+              "exception.message": "conflict",
+              "exception.type": "ToolError",
+              "exception.stacktrace": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/mlflow/tracing/provider.py\", line 311, in with_active_span\n    yield\n  File \"/usr/local/lib/python3.12/site-packages/mlflow/tracing/fluent.py\", line 696, in start_span\n    yield mlflow_span\n  File \"/app/app/agent.py\", line 99, in agent_events\n    result = await execute_tool(\"create_ticket\", arguments, identity, authorization,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/tools.py\", line 150, in execute_tool\n    result = await call_nimbus(client, method, path, body, authorization, operation_key if name == \"create_ticket\" else None, config, deadline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/tools.py\", line 121, in call_nimbus\n    raise ToolError(\"conflict\")\napp.tools.ToolError: conflict"
+            }
+          }
+        ],
+        "status": {
+          "code": "STATUS_CODE_ERROR",
+          "message": "ToolError: conflict"
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-ce67dee369dcfcbd90b88e9374c8f8bf\"",
+          "mlflow.spanType": "\"AGENT\"",
+          "mlflow.spanInputs": "{\"request_id\": \"cfc448fc-24bf-4c3b-94ba-d5814f08f6c4\", \"dialog_id\": \"c45fa5e3-bcc9-4621-b0cf-0eb99ea914bb\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения cae36f7a-4d36-431a-a148-8b2bfa61dbe3\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"fb7635fe75f8b29847b690e2aaaec76ccd11afdaadddc01170b99a59294dac07\", \"prompt\": \"f7782c094ea3670860cc967ef28b7af2910929e54ce828f15d661b7d87bc8660\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+          "mlflow.spanLogLevel": "40"
+        },
+        "links": []
+      },
+      {
+        "trace_id": "zmfe42nc/L2QuI6TdMj4vw==",
+        "span_id": "UxoFUf1xYnI=",
+        "parent_span_id": "Y+pukoSI320=",
+        "name": "create_ticket",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797030967785667284,
+        "end_time_unix_nano": 1797030967831733545,
+        "events": [
+          {
+            "name": "exception",
+            "time_unix_nano": 1797030967831390464,
+            "attributes": {
+              "exception.message": "conflict",
+              "exception.type": "ToolError",
+              "exception.stacktrace": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/mlflow/tracing/provider.py\", line 311, in with_active_span\n    yield\n  File \"/usr/local/lib/python3.12/site-packages/mlflow/tracing/fluent.py\", line 696, in start_span\n    yield mlflow_span\n  File \"/app/app/agent.py\", line 99, in agent_events\n    result = await execute_tool(\"create_ticket\", arguments, identity, authorization,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/tools.py\", line 150, in execute_tool\n    result = await call_nimbus(client, method, path, body, authorization, operation_key if name == \"create_ticket\" else None, config, deadline)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/tools.py\", line 121, in call_nimbus\n    raise ToolError(\"conflict\")\napp.tools.ToolError: conflict"
+            }
+          }
+        ],
+        "status": {
+          "code": "STATUS_CODE_ERROR",
+          "message": "ToolError: conflict"
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-ce67dee369dcfcbd90b88e9374c8f8bf\"",
+          "mlflow.spanType": "\"TOOL\"",
+          "mlflow.spanInputs": "{\"proposal_id\": \"cae36f7a-4d36-431a-a148-8b2bfa61dbe3\"}",
+          "mlflow.spanOutputs": "{\"error\": \"conflict\"}",
+          "mlflow.spanLogLevel": "40"
+        },
+        "links": []
+      }
+    ]
+  }
+}

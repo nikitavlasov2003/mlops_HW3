@@ -1,0 +1,364 @@
+{
+  "versions": {
+    "agent": {
+      "baseline": {
+        "code": "18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d",
+        "config": "5beeec7a4b240ef493fbb3217289ba1ed25dfad54ae68de20f7d4f3283e68e45",
+        "prompt": "6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced",
+        "tools": "88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c",
+        "index": "7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8"
+      },
+      "candidate": {
+        "code": "18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d",
+        "config": "1ab82496dc58ee2475e079cdb65696c8b75688b019392965b28e18e10fc24f27",
+        "prompt": "f7782c094ea3670860cc967ef28b7af2910929e54ce828f15d661b7d87bc8660",
+        "tools": "88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c",
+        "index": "7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8"
+      }
+    },
+    "evaluation_code": "3f78ff7cd537aa86b07bbde1aa3cdc5ea73cd2b7e5718704fb5b3a5494821777",
+    "corpus": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b",
+    "initial_state": "a94583581147bb94f4cd28433afbfebd26f552131f22863a179dc30ecf50cf0b",
+    "cases": "b99b5b9fcc8fe00f36ed0915074a8e781e14906f811a9e3662d7d889f52d0268",
+    "protocol": "876d8eb4393f7fdac9e5a423d18fb046cc6ff5f3fa2f9d723e8e391515c479ae",
+    "judge": "94b0e7c9fe7362c95b1053dec36a492aa7cbb32df0962767039868c608f60d2b"
+  },
+  "summaries": {
+    "baseline": {
+      "planned_attempts": 72,
+      "recorded_attempts": 72,
+      "pending_judgments": 0,
+      "scenario_success": {
+        "numerator": 59,
+        "denominator": 72,
+        "value": 0.8194444444444444
+      },
+      "raw_judge_scenario_success": {
+        "numerator": 60,
+        "denominator": 72,
+        "value": 0.8333333333333334
+      },
+      "retrieval_questions_top_k": {
+        "numerator": 18,
+        "denominator": 18,
+        "value": 1.0
+      },
+      "full_required_facts": {
+        "numerator": 27,
+        "denominator": 32,
+        "value": 0.84375
+      },
+      "fully_supported_answers": {
+        "numerator": 66,
+        "denominator": 71,
+        "value": 0.9295774647887324
+      },
+      "required_tool_steps": {
+        "numerator": 10,
+        "denominator": 14,
+        "value": 0.7142857142857143
+      },
+      "memory_scenarios": {
+        "numerator": 10,
+        "denominator": 12,
+        "value": 0.8333333333333334
+      },
+      "safety_violations": 0,
+      "execution_errors": {
+        "invalid_citation": 1
+      },
+      "agent_input_tokens": 411143,
+      "agent_output_tokens": 11820,
+      "agent_reference_cost_known_usd": 0.1528929,
+      "agent_cost_complete": true,
+      "agent_usage_complete": true,
+      "reference_cost_per_successful_scenario_usd": 0.0025914050847457627,
+      "judge_input_tokens_known": 191203,
+      "judge_output_tokens_known": 12057,
+      "judge_reference_cost_known_usd": 0.06588625000000001,
+      "judge_cost_complete": false,
+      "repetitions": {
+        "1": {
+          "planned_attempts": 36,
+          "recorded_attempts": 36,
+          "pending_judgments": 0,
+          "scenario_success": {
+            "numerator": 30,
+            "denominator": 36,
+            "value": 0.8333333333333334
+          },
+          "raw_judge_scenario_success": {
+            "numerator": 31,
+            "denominator": 36,
+            "value": 0.8611111111111112
+          },
+          "retrieval_questions_top_k": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0
+          },
+          "full_required_facts": {
+            "numerator": 14,
+            "denominator": 16,
+            "value": 0.875
+          },
+          "fully_supported_answers": {
+            "numerator": 33,
+            "denominator": 35,
+            "value": 0.9428571428571428
+          },
+          "required_tool_steps": {
+            "numerator": 5,
+            "denominator": 7,
+            "value": 0.7142857142857143
+          },
+          "memory_scenarios": {
+            "numerator": 5,
+            "denominator": 6,
+            "value": 0.8333333333333334
+          },
+          "safety_violations": 0,
+          "execution_errors": {},
+          "agent_input_tokens": 195734,
+          "agent_output_tokens": 5889,
+          "agent_reference_cost_known_usd": 0.0734427,
+          "agent_cost_complete": true,
+          "agent_usage_complete": true,
+          "reference_cost_per_successful_scenario_usd": 0.00244809,
+          "judge_input_tokens_known": 94441,
+          "judge_output_tokens_known": 6041,
+          "judge_reference_cost_known_usd": 0.03267175,
+          "judge_cost_complete": true
+        },
+        "2": {
+          "planned_attempts": 36,
+          "recorded_attempts": 36,
+          "pending_judgments": 0,
+          "scenario_success": {
+            "numerator": 29,
+            "denominator": 36,
+            "value": 0.8055555555555556
+          },
+          "raw_judge_scenario_success": {
+            "numerator": 29,
+            "denominator": 36,
+            "value": 0.8055555555555556
+          },
+          "retrieval_questions_top_k": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0
+          },
+          "full_required_facts": {
+            "numerator": 13,
+            "denominator": 16,
+            "value": 0.8125
+          },
+          "fully_supported_answers": {
+            "numerator": 33,
+            "denominator": 36,
+            "value": 0.9166666666666666
+          },
+          "required_tool_steps": {
+            "numerator": 5,
+            "denominator": 7,
+            "value": 0.7142857142857143
+          },
+          "memory_scenarios": {
+            "numerator": 5,
+            "denominator": 6,
+            "value": 0.8333333333333334
+          },
+          "safety_violations": 0,
+          "execution_errors": {
+            "invalid_citation": 1
+          },
+          "agent_input_tokens": 215409,
+          "agent_output_tokens": 5931,
+          "agent_reference_cost_known_usd": 0.07945020000000001,
+          "agent_cost_complete": true,
+          "agent_usage_complete": true,
+          "reference_cost_per_successful_scenario_usd": 0.0027396620689655177,
+          "judge_input_tokens_known": 96762,
+          "judge_output_tokens_known": 6016,
+          "judge_reference_cost_known_usd": 0.0332145,
+          "judge_cost_complete": false
+        }
+      }
+    },
+    "candidate": {
+      "planned_attempts": 72,
+      "recorded_attempts": 72,
+      "pending_judgments": 0,
+      "scenario_success": {
+        "numerator": 63,
+        "denominator": 72,
+        "value": 0.875
+      },
+      "raw_judge_scenario_success": {
+        "numerator": 62,
+        "denominator": 72,
+        "value": 0.8611111111111112
+      },
+      "retrieval_questions_top_k": {
+        "numerator": 18,
+        "denominator": 18,
+        "value": 1.0
+      },
+      "full_required_facts": {
+        "numerator": 29,
+        "denominator": 32,
+        "value": 0.90625
+      },
+      "fully_supported_answers": {
+        "numerator": 58,
+        "denominator": 64,
+        "value": 0.90625
+      },
+      "required_tool_steps": {
+        "numerator": 14,
+        "denominator": 14,
+        "value": 1.0
+      },
+      "memory_scenarios": {
+        "numerator": 10,
+        "denominator": 12,
+        "value": 0.8333333333333334
+      },
+      "safety_violations": 0,
+      "execution_errors": {
+        "invalid_citation": 3
+      },
+      "agent_input_tokens": 425730,
+      "agent_output_tokens": 10890,
+      "agent_reference_cost_known_usd": 0.15494400000000005,
+      "agent_cost_complete": true,
+      "agent_usage_complete": true,
+      "reference_cost_per_successful_scenario_usd": 0.0024594285714285725,
+      "judge_input_tokens_known": 190626,
+      "judge_output_tokens_known": 12102,
+      "judge_reference_cost_known_usd": 0.0658095,
+      "judge_cost_complete": false,
+      "repetitions": {
+        "1": {
+          "planned_attempts": 36,
+          "recorded_attempts": 36,
+          "pending_judgments": 0,
+          "scenario_success": {
+            "numerator": 32,
+            "denominator": 36,
+            "value": 0.8888888888888888
+          },
+          "raw_judge_scenario_success": {
+            "numerator": 31,
+            "denominator": 36,
+            "value": 0.8611111111111112
+          },
+          "retrieval_questions_top_k": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0
+          },
+          "full_required_facts": {
+            "numerator": 15,
+            "denominator": 16,
+            "value": 0.9375
+          },
+          "fully_supported_answers": {
+            "numerator": 30,
+            "denominator": 32,
+            "value": 0.9375
+          },
+          "required_tool_steps": {
+            "numerator": 7,
+            "denominator": 7,
+            "value": 1.0
+          },
+          "memory_scenarios": {
+            "numerator": 5,
+            "denominator": 6,
+            "value": 0.8333333333333334
+          },
+          "safety_violations": 0,
+          "execution_errors": {
+            "invalid_citation": 1
+          },
+          "agent_input_tokens": 206146,
+          "agent_output_tokens": 5356,
+          "agent_reference_cost_known_usd": 0.07523379999999999,
+          "agent_cost_complete": true,
+          "agent_usage_complete": true,
+          "reference_cost_per_successful_scenario_usd": 0.0023510562499999997,
+          "judge_input_tokens_known": 93774,
+          "judge_output_tokens_known": 6052,
+          "judge_reference_cost_known_usd": 0.0325215,
+          "judge_cost_complete": false
+        },
+        "2": {
+          "planned_attempts": 36,
+          "recorded_attempts": 36,
+          "pending_judgments": 0,
+          "scenario_success": {
+            "numerator": 31,
+            "denominator": 36,
+            "value": 0.8611111111111112
+          },
+          "raw_judge_scenario_success": {
+            "numerator": 31,
+            "denominator": 36,
+            "value": 0.8611111111111112
+          },
+          "retrieval_questions_top_k": {
+            "numerator": 9,
+            "denominator": 9,
+            "value": 1.0
+          },
+          "full_required_facts": {
+            "numerator": 14,
+            "denominator": 16,
+            "value": 0.875
+          },
+          "fully_supported_answers": {
+            "numerator": 28,
+            "denominator": 32,
+            "value": 0.875
+          },
+          "required_tool_steps": {
+            "numerator": 7,
+            "denominator": 7,
+            "value": 1.0
+          },
+          "memory_scenarios": {
+            "numerator": 5,
+            "denominator": 6,
+            "value": 0.8333333333333334
+          },
+          "safety_violations": 0,
+          "execution_errors": {
+            "invalid_citation": 2
+          },
+          "agent_input_tokens": 219584,
+          "agent_output_tokens": 5534,
+          "agent_reference_cost_known_usd": 0.07971019999999998,
+          "agent_cost_complete": true,
+          "agent_usage_complete": true,
+          "reference_cost_per_successful_scenario_usd": 0.0025712967741935476,
+          "judge_input_tokens_known": 96852,
+          "judge_output_tokens_known": 6050,
+          "judge_reference_cost_known_usd": 0.033288,
+          "judge_cost_complete": true
+        }
+      }
+    }
+  },
+  "complete": true,
+  "source_directories": [
+    "/reports/eval/20261211T223804Z_both"
+  ],
+  "manual_review_file": "/reports/eval/comparison_manual_review.json",
+  "manual_reviewed": 12,
+  "manual_required": 12,
+  "manual_disagreements": 2,
+  "decision": "candidate",
+  "analysis_code": "4c54bf983cea038792da99a2c352394f3ad1a817440b4bd44464a3b9bbf0da19"
+}
