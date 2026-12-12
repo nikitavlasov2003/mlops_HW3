@@ -15,6 +15,5 @@ COPY tools tools
 COPY tests tests
 COPY data data
 COPY infra infra
-COPY reports/EXPERIMENT.md reports/EVALUATION.md reports/
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
