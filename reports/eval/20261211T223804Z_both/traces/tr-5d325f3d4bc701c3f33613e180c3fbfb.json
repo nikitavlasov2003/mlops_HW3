@@ -1,0 +1,83 @@
+{
+  "info": {
+    "trace_id": "tr-5d325f3d4bc701c3f33613e180c3fbfb",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-11T23:14:29.800Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.user": "root",
+      "mlflow.source.name": "/app/tools/eval_worker.py",
+      "mlflow.traceOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T907cc58341fe4cf5a594f44f692912a4 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], ...",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 7521, \"num_spans\": 2, \"max\": 2641, \"p25\": 1632, \"p50\": 1968, \"p75\": 2304}",
+      "mlflow.trace.sizeBytes": "7521",
+      "mlflow.source.git.commit": "",
+      "mlflow.source.git.repoURL": "",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.traceInputs": "{\"request_id\": \"5026346d-59ff-40ab-a82c-5abb2dd297b9\", \"dialog_id\": \"8ab3bea7-4c3f-4889-aa65-7c47883b9379\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения fff5fd11-34a5-45d9-ba84-2712be2bb0f2\", \"ve...",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.source.git.branch": ""
+    },
+    "tags": {
+      "mlflow.artifactLocation": "mlflow-artifacts:/1/traces/tr-5d325f3d4bc701c3f33613e180c3fbfb/artifacts",
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.traceName": "support_request"
+    },
+    "request_preview": "{\"request_id\": \"5026346d-59ff-40ab-a82c-5abb2dd297b9\", \"dialog_id\": \"8ab3bea7-4c3f-4889-aa65-7c47883b9379\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения fff5fd11-34a5-45d9-ba84-2712be2bb0f2\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"1c357cd1ef29a8fca1877973b6ad1e0a344738567bf3c1c73865c9cbe3c99b9d\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+    "response_preview": "{\"state\": \"completed\", \"answer\": \"Обращение T907cc58341fe4cf5a594f44f692912a4 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4678090150009666, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"fff5fd11-34a5-45d9-ba84-2712be2bb0f2\"}, \"result\": {\"ticket_id\": \"T907cc58341fe4cf5a594f44f692912a4\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Проблема с поиском файла\", \"description\": \"Поиск не находит файл пользователя, требуется проверка сервиса поиска.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.41103402199951233}]}}",
+    "execution_duration_ms": 435
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "XTJfPUvHAcPzNhPhgMP7+w==",
+        "span_id": "CBCyh0oUSYg=",
+        "parent_span_id": null,
+        "name": "support_request",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797030869800097891,
+        "end_time_unix_nano": 1797030870235732956,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-5d325f3d4bc701c3f33613e180c3fbfb\"",
+          "mlflow.spanType": "\"AGENT\"",
+          "mlflow.spanInputs": "{\"request_id\": \"5026346d-59ff-40ab-a82c-5abb2dd297b9\", \"dialog_id\": \"8ab3bea7-4c3f-4889-aa65-7c47883b9379\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения fff5fd11-34a5-45d9-ba84-2712be2bb0f2\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"1c357cd1ef29a8fca1877973b6ad1e0a344738567bf3c1c73865c9cbe3c99b9d\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+          "mlflow.spanOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T907cc58341fe4cf5a594f44f692912a4 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4678090150009666, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"fff5fd11-34a5-45d9-ba84-2712be2bb0f2\"}, \"result\": {\"ticket_id\": \"T907cc58341fe4cf5a594f44f692912a4\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Проблема с поиском файла\", \"description\": \"Поиск не находит файл пользователя, требуется проверка сервиса поиска.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.41103402199951233}]}}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      },
+      {
+        "trace_id": "XTJfPUvHAcPzNhPhgMP7+w==",
+        "span_id": "34UZo8qOA4w=",
+        "parent_span_id": "CBCyh0oUSYg=",
+        "name": "create_ticket",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797030869823256044,
+        "end_time_unix_nano": 1797030870231347489,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-5d325f3d4bc701c3f33613e180c3fbfb\"",
+          "mlflow.spanType": "\"TOOL\"",
+          "mlflow.spanInputs": "{\"proposal_id\": \"fff5fd11-34a5-45d9-ba84-2712be2bb0f2\"}",
+          "mlflow.spanOutputs": "{\"ticket_id\": \"T907cc58341fe4cf5a594f44f692912a4\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Проблема с поиском файла\", \"description\": \"Поиск не находит файл пользователя, требуется проверка сервиса поиска.\", \"priority\": \"P2\", \"status\": \"open\"}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}

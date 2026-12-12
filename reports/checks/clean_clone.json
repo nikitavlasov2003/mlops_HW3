@@ -1,0 +1,42 @@
+{
+  "check_pass": true,
+  "source_commit": "bda2e57a81173dd29e612f6ac045f32d1ffc546c",
+  "health": {
+    "status": "ok",
+    "dependencies": {
+      "postgres": {
+        "status": "ok"
+      },
+      "qdrant": {
+        "status": "ok"
+      },
+      "nimbus": {
+        "status": "ok"
+      },
+      "mlflow": {
+        "status": "ok"
+      }
+    },
+    "llm": {
+      "status": "not_checked"
+    },
+    "embeddings": {
+      "status": "not_checked"
+    }
+  },
+  "persisted_dialog": {
+    "dialog_id": "89843391-08bd-4c6b-b9f1-d708c0d803dc",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Привет! Ответь одной короткой фразой",
+        "request_id": "4bcb7de8-8401-4091-bddb-bc8c0a836d0f"
+      },
+      {
+        "role": "assistant",
+        "content": "Привет! Чем могу помочь?",
+        "request_id": "4bcb7de8-8401-4091-bddb-bc8c0a836d0f"
+      }
+    ]
+  }
+}

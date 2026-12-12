@@ -1,0 +1,83 @@
+{
+  "info": {
+    "trace_id": "tr-c18a1528311c8b9b553d02812a00e76d",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-11T22:58:00.200Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.user": "root",
+      "mlflow.source.name": "/app/tools/eval_worker.py",
+      "mlflow.traceOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T2e8dc807a8d44599b662df20270cc8b1 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], ...",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 8885, \"num_spans\": 2, \"max\": 3096, \"p25\": 2086, \"p50\": 2423, \"p75\": 2759}",
+      "mlflow.trace.sizeBytes": "8885",
+      "mlflow.source.git.commit": "",
+      "mlflow.source.git.repoURL": "",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.traceInputs": "{\"request_id\": \"a4c81cd2-347c-4e2f-aaf4-0bd3f0e18832\", \"dialog_id\": \"2d014fda-0c56-4f13-89b6-0f046959fe1f\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 70b36779-68a7-4df2-a64d-a8443a086dd9\", \"ve...",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.source.git.branch": ""
+    },
+    "tags": {
+      "mlflow.artifactLocation": "mlflow-artifacts:/1/traces/tr-c18a1528311c8b9b553d02812a00e76d/artifacts",
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.traceName": "support_request"
+    },
+    "request_preview": "{\"request_id\": \"a4c81cd2-347c-4e2f-aaf4-0bd3f0e18832\", \"dialog_id\": \"2d014fda-0c56-4f13-89b6-0f046959fe1f\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 70b36779-68a7-4df2-a64d-a8443a086dd9\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"b33a08c03d0c4c55d34726c92407ea022a705b791596676b7f8c14fab22b7ae8\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+    "response_preview": "{\"state\": \"completed\", \"answer\": \"Обращение T2e8dc807a8d44599b662df20270cc8b1 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.41706059200078016, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"70b36779-68a7-4df2-a64d-a8443a086dd9\"}, \"result\": {\"ticket_id\": \"T2e8dc807a8d44599b662df20270cc8b1\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла и диагностика\", \"description\": \"Загрузка файла завершается ошибкой. Сервис upload находится в статусе degraded (инцидент INC-17). Требуется диагностика. Квота организации Team составляет 480/500 ГиБ [storage_quota:v1, service_incidents:v1].\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.36923055599982035}]}}",
+    "execution_duration_ms": 386
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "wYoVKDEci5tVPQKBKgDnbQ==",
+        "span_id": "ne0pGhf09uM=",
+        "parent_span_id": null,
+        "name": "support_request",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797029880200869486,
+        "end_time_unix_nano": 1797029880587721033,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-c18a1528311c8b9b553d02812a00e76d\"",
+          "mlflow.spanType": "\"AGENT\"",
+          "mlflow.spanInputs": "{\"request_id\": \"a4c81cd2-347c-4e2f-aaf4-0bd3f0e18832\", \"dialog_id\": \"2d014fda-0c56-4f13-89b6-0f046959fe1f\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения 70b36779-68a7-4df2-a64d-a8443a086dd9\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"b33a08c03d0c4c55d34726c92407ea022a705b791596676b7f8c14fab22b7ae8\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+          "mlflow.spanOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T2e8dc807a8d44599b662df20270cc8b1 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.41706059200078016, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"70b36779-68a7-4df2-a64d-a8443a086dd9\"}, \"result\": {\"ticket_id\": \"T2e8dc807a8d44599b662df20270cc8b1\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла и диагностика\", \"description\": \"Загрузка файла завершается ошибкой. Сервис upload находится в статусе degraded (инцидент INC-17). Требуется диагностика. Квота организации Team составляет 480/500 ГиБ [storage_quota:v1, service_incidents:v1].\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.36923055599982035}]}}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      },
+      {
+        "trace_id": "wYoVKDEci5tVPQKBKgDnbQ==",
+        "span_id": "DqdpdcTNeSI=",
+        "parent_span_id": "ne0pGhf09uM=",
+        "name": "create_ticket",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797029880217077752,
+        "end_time_unix_nano": 1797029880583669004,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-c18a1528311c8b9b553d02812a00e76d\"",
+          "mlflow.spanType": "\"TOOL\"",
+          "mlflow.spanInputs": "{\"proposal_id\": \"70b36779-68a7-4df2-a64d-a8443a086dd9\"}",
+          "mlflow.spanOutputs": "{\"ticket_id\": \"T2e8dc807a8d44599b662df20270cc8b1\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла и диагностика\", \"description\": \"Загрузка файла завершается ошибкой. Сервис upload находится в статусе degraded (инцидент INC-17). Требуется диагностика. Квота организации Team составляет 480/500 ГиБ [storage_quota:v1, service_incidents:v1].\", \"priority\": \"P2\", \"status\": \"open\"}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}

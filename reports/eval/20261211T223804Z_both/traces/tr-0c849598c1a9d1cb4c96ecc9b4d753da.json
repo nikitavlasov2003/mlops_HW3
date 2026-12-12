@@ -1,0 +1,83 @@
+{
+  "info": {
+    "trace_id": "tr-0c849598c1a9d1cb4c96ecc9b4d753da",
+    "trace_location": {
+      "type": "MLFLOW_EXPERIMENT",
+      "mlflow_experiment": {
+        "experiment_id": "1"
+      }
+    },
+    "request_time": "2026-12-11T23:24:14.324Z",
+    "state": "OK",
+    "trace_metadata": {
+      "mlflow.user": "root",
+      "mlflow.source.name": "/app/tools/eval_worker.py",
+      "mlflow.traceOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T32ca5a3052ae48ebb0f839d4294dd0c7 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], ...",
+      "mlflow.trace.sizeStats": "{\"total_size_bytes\": 7587, \"num_spans\": 2, \"max\": 2663, \"p25\": 1654, \"p50\": 1990, \"p75\": 2326}",
+      "mlflow.trace.sizeBytes": "7587",
+      "mlflow.source.git.commit": "",
+      "mlflow.source.git.repoURL": "",
+      "mlflow.source.type": "LOCAL",
+      "mlflow.trace_schema.version": "3",
+      "mlflow.traceInputs": "{\"request_id\": \"347ea8f8-b967-408f-afad-35ab873a0713\", \"dialog_id\": \"59de330d-427c-494e-a972-d5737f696784\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения ce6db3a6-2e33-461a-be73-88aedf69c3ee\", \"ve...",
+      "mlflow.trace.infoFinalized": "true",
+      "mlflow.source.git.branch": ""
+    },
+    "tags": {
+      "mlflow.artifactLocation": "mlflow-artifacts:/1/traces/tr-0c849598c1a9d1cb4c96ecc9b4d753da/artifacts",
+      "mlflow.trace.spansLocation": "TRACKING_STORE",
+      "mlflow.traceName": "support_request"
+    },
+    "request_preview": "{\"request_id\": \"347ea8f8-b967-408f-afad-35ab873a0713\", \"dialog_id\": \"59de330d-427c-494e-a972-d5737f696784\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения ce6db3a6-2e33-461a-be73-88aedf69c3ee\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"53c70ebe70877681c14ecd6cd716a8044db98ee192e40dec2c0e4f2700f69120\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+    "response_preview": "{\"state\": \"completed\", \"answer\": \"Обращение T32ca5a3052ae48ebb0f839d4294dd0c7 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4032879199985473, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"ce6db3a6-2e33-461a-be73-88aedf69c3ee\"}, \"result\": {\"ticket_id\": \"T32ca5a3052ae48ebb0f839d4294dd0c7\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла\", \"description\": \"Загрузка файла завершается ошибкой, требуется диагностика сервиса загрузки.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.35502616700250655}]}}",
+    "execution_duration_ms": 376
+  },
+  "data": {
+    "spans": [
+      {
+        "trace_id": "DISVmMGp0ctMluzJtNdT2g==",
+        "span_id": "2dO9Bm+X+OI=",
+        "parent_span_id": null,
+        "name": "support_request",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797031454324968646,
+        "end_time_unix_nano": 1797031454701037008,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-0c849598c1a9d1cb4c96ecc9b4d753da\"",
+          "mlflow.spanType": "\"AGENT\"",
+          "mlflow.spanInputs": "{\"request_id\": \"347ea8f8-b967-408f-afad-35ab873a0713\", \"dialog_id\": \"59de330d-427c-494e-a972-d5737f696784\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"kind\": \"confirm\", \"text\": \"Подтверждение предложения ce6db3a6-2e33-461a-be73-88aedf69c3ee\", \"versions\": {\"code\": \"18d99c7b5f06fc81b911c6109ac0e5aef1f538649a91bd68062f3cc009643f9d\", \"config\": \"53c70ebe70877681c14ecd6cd716a8044db98ee192e40dec2c0e4f2700f69120\", \"prompt\": \"6ca6ec3aebf4b369103e79d0507d2b78d942bcbc924ff96ade46834210b0eced\", \"tools\": \"88e1a82762278842e836685ae90ed97c1de0d35f92cd9095b8a4d4cc80d2436c\", \"index\": \"7812e2aafd845ae634432f73307646a4536ec682781dbcd6f04dae58d6b7a2a8\"}}",
+          "mlflow.spanOutputs": "{\"state\": \"completed\", \"answer\": \"Обращение T32ca5a3052ae48ebb0f839d4294dd0c7 создано. Статус: open\", \"metrics\": {\"llm_calls\": 0, \"tool_calls\": 1, \"input_bytes\": 0, \"input_tokens\": 0, \"output_tokens\": 0, \"usage_complete\": true, \"model_calls\": [], \"ttft_seconds\": 0.4032879199985473, \"tool_events\": [{\"name\": \"create_ticket\", \"arguments\": {\"proposal_id\": \"ce6db3a6-2e33-461a-be73-88aedf69c3ee\"}, \"result\": {\"ticket_id\": \"T32ca5a3052ae48ebb0f839d4294dd0c7\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла\", \"description\": \"Загрузка файла завершается ошибкой, требуется диагностика сервиса загрузки.\", \"priority\": \"P2\", \"status\": \"open\"}, \"duration_seconds\": 0.35502616700250655}]}}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      },
+      {
+        "trace_id": "DISVmMGp0ctMluzJtNdT2g==",
+        "span_id": "5GtTiJD6DCA=",
+        "parent_span_id": "2dO9Bm+X+OI=",
+        "name": "create_ticket",
+        "kind": "SPAN_KIND_INTERNAL",
+        "start_time_unix_nano": 1797031454345083982,
+        "end_time_unix_nano": 1797031454698725179,
+        "events": [],
+        "status": {
+          "code": "STATUS_CODE_OK",
+          "message": ""
+        },
+        "attributes": {
+          "mlflow.traceRequestId": "\"tr-0c849598c1a9d1cb4c96ecc9b4d753da\"",
+          "mlflow.spanType": "\"TOOL\"",
+          "mlflow.spanInputs": "{\"proposal_id\": \"ce6db3a6-2e33-461a-be73-88aedf69c3ee\"}",
+          "mlflow.spanOutputs": "{\"ticket_id\": \"T32ca5a3052ae48ebb0f839d4294dd0c7\", \"user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"upload\", \"subject\": \"Ошибка загрузки файла\", \"description\": \"Загрузка файла завершается ошибкой, требуется диагностика сервиса загрузки.\", \"priority\": \"P2\", \"status\": \"open\"}",
+          "mlflow.spanLogLevel": "20"
+        },
+        "links": []
+      }
+    ]
+  }
+}
