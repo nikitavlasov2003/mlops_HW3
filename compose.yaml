@@ -1,0 +1,119 @@
+name: nimbus-support
+
+services:
+  postgres:
+    image: postgres:16@sha256:9e2cf6287f25c3151f4c9421ccce2b17f3e60061c111a29165e0d2cdd9ff0a97
+    environment:
+      POSTGRES_USER: nimbus
+      POSTGRES_DB: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run python tools/manage.py up}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nimbus -d nimbus"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3@sha256:688a2aad51c5d5321b475f797ba54d706c712988b80a20d4a56bc70b321f3649
+    ports:
+      - "127.0.0.1:16333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  mlflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.mlflow
+    image: nimbus-support-mlflow:local
+    command:
+      - mlflow
+      - server
+      - --host
+      - 0.0.0.0
+      - --port
+      - "5000"
+      - --workers
+      - "1"
+      - --serve-artifacts
+      - --artifacts-destination
+      - /mlartifacts
+      - --allowed-hosts
+      - mlflow,mlflow:5000,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000,localhost:15000,127.0.0.1:15000
+    environment:
+      MLFLOW_BACKEND_STORE_URI: postgresql+psycopg://nimbus:${POSTGRES_PASSWORD}@postgres:5432/mlflow
+    ports:
+      - "127.0.0.1:15000:5000"
+    volumes:
+      - mlflow_artifacts:/mlartifacts
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health', timeout=5)"]
+      interval: 10s
+      timeout: 6s
+      start_period: 30s
+      retries: 18
+
+  nimbus:
+    build: .
+    image: nimbus-support-app:local
+    command: ["uvicorn", "nimbus.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD}@postgres:5432/nimbus
+      NIMBUS_TOKEN_ALICE: ${NIMBUS_TOKEN_ALICE:-}
+      NIMBUS_TOKEN_ANTON: ${NIMBUS_TOKEN_ANTON:-}
+      NIMBUS_TOKEN_OLGA: ${NIMBUS_TOKEN_OLGA:-}
+      NIMBUS_TOKEN_BORIS: ${NIMBUS_TOKEN_BORIS:-}
+    ports:
+      - "127.0.0.1:18002:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=8)"]
+      interval: 10s
+      timeout: 9s
+      retries: 12
+
+  app:
+    build: .
+    image: nimbus-support-app:local
+    environment:
+      AGENT_CONFIG: ${AGENT_CONFIG:-baseline}
+      DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD}@postgres:5432/nimbus
+      QDRANT_URL: http://qdrant:6333
+      NIMBUS_URL: http://nimbus:8000
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      MLFLOW_HTTP_REQUEST_TIMEOUT: "5"
+      MLFLOW_HTTP_REQUEST_MAX_RETRIES: "0"
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      HTTPS_PROXY: ${HTTPS_PROXY:-}
+      NIMBUS_TOKEN_ALICE: ${NIMBUS_TOKEN_ALICE:-}
+      NIMBUS_TOKEN_ANTON: ${NIMBUS_TOKEN_ANTON:-}
+      NIMBUS_TOKEN_OLGA: ${NIMBUS_TOKEN_OLGA:-}
+      NIMBUS_TOKEN_BORIS: ${NIMBUS_TOKEN_BORIS:-}
+    ports:
+      - "127.0.0.1:18000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+      mlflow:
+        condition: service_healthy
+      nimbus:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=30)"]
+      interval: 15s
+      timeout: 32s
+      retries: 12
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  mlflow_artifacts:
